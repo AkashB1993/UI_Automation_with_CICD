@@ -32,7 +32,7 @@
                     echo "Checking out branch: ${params.BRANCH}"
                     git branch: params.BRANCH,
                         credentialsId: 'github-credentials',
-                        url: 'https://github.com/Ranjeetvelocity13/5_Sep_Playwright_Framework.git'
+                        url: 'https://github.com/AkashB1993/UI_Automation_with_CICD.git'
                 }
             }
 
