@@ -271,7 +271,7 @@
 
             cleanup {
                 echo 'Cleaning Jenkins workspace...'
-                cleanWs()
+                // cleanWs()
             }
         }
     }
