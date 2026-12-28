@@ -177,7 +177,7 @@
                         echo 'Sending execution report through email...'
 
                         emailext(
-                            to: 'akashborad37@gmail.com',
+                            to: 'akashborade37@gmail.com',
                             mimeType: 'text/html',
                             subject: "Playwright Report - Build #${env.BUILD_NUMBER} - ${currentBuild.currentResult}",
                             body: """
